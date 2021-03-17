@@ -7,4 +7,4 @@ Our applications may show AdMob ads which are COPPA-compliant . If you need more
 Cookies
 A cookie is a small string of text that we, and/or our Third Parties, send to your mobile device. Some cookies are necessary to enable a game to function properly and to allow your gameplay experience to continue from one session another. However, if you block or erase cookies, or change the settings of your device, your App experience may be affected and may be limited.
 Contacting Us
-If there are any questions regarding this privacy policy you may contact us using the email: xoxogirlgames@gmail.com
+If there are any questions regarding this privacy policy you may contact us using the email: pinkcircledev@gmail.com
